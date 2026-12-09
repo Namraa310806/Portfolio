@@ -1,5 +1,25 @@
 [
   {
+    "number": 15484,
+    "title": "Fix Float.Array.shuffle rand validation",
+    "url": "https://github.com/ocaml/ocaml/pull/15484",
+    "mergedAt": "2026-12-09T18:29:18Z",
+    "repository": {
+      "name": "ocaml",
+      "nameWithOwner": "ocaml/ocaml"
+    }
+  },
+  {
+    "number": 11220,
+    "title": "docs: note that prefork workers close Django's connection pool after …",
+    "url": "https://github.com/celery/celery/pull/11220",
+    "mergedAt": "2026-12-08T18:42:23Z",
+    "repository": {
+      "name": "celery",
+      "nameWithOwner": "celery/celery"
+    }
+  },
+  {
     "number": 22244,
     "title": "Fixed #37442 -- Fixed JSONL deserialization of Unicode line separators.",
     "url": "https://github.com/django/django/pull/22244",
