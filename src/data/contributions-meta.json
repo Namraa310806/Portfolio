@@ -1,5 +1,5 @@
 {
-  "totalPRs": 225,
+  "totalPRs": 227,
   "totalRepositories": 17,
   "flagshipRepos": [
     {
@@ -20,7 +20,7 @@
       "name": "openfoodfacts-explorer",
       "displayName": "Open Food Facts",
       "repositoryUrl": "https://github.com/openfoodfacts/openfoodfacts-explorer",
-      "prCount": 3,
+      "prCount": 4,
       "org": "off"
     },
     {
@@ -75,6 +75,12 @@
       "prCount": 3
     },
     {
+      "name": "ocaml",
+      "displayName": "ocaml",
+      "repositoryUrl": "https://github.com/ocaml/ocaml",
+      "prCount": 2
+    },
+    {
       "name": "CertiNova",
       "displayName": "CertiNova",
       "repositoryUrl": "https://github.com/12fahed/CertiNova",
@@ -85,12 +91,6 @@
       "displayName": "KrishiSetu",
       "repositoryUrl": "https://github.com/aditiraj2006/KrishiSetu",
       "prCount": 2
-    },
-    {
-      "name": "ocaml",
-      "displayName": "ocaml",
-      "repositoryUrl": "https://github.com/ocaml/ocaml",
-      "prCount": 1
     },
     {
       "name": "AlgoMate",
@@ -155,22 +155,28 @@
       "prCount": 5
     },
     {
+      "name": "openfoodfacts-explorer",
+      "displayName": "Open Food Facts",
+      "repositoryUrl": "https://github.com/openfoodfacts/openfoodfacts-explorer",
+      "prCount": 4
+    },
+    {
       "name": "UltimateHealth",
       "displayName": "UltimateHealth",
       "repositoryUrl": "https://github.com/SB2318/UltimateHealth",
       "prCount": 4
     },
     {
-      "name": "openfoodfacts-explorer",
-      "displayName": "Open Food Facts",
-      "repositoryUrl": "https://github.com/openfoodfacts/openfoodfacts-explorer",
-      "prCount": 3
-    },
-    {
       "name": "SANJEEVANI",
       "displayName": "SANJEEVANI",
       "repositoryUrl": "https://github.com/Ann-Maria-Jaison/SANJEEVANI",
       "prCount": 3
+    },
+    {
+      "name": "ocaml",
+      "displayName": "ocaml",
+      "repositoryUrl": "https://github.com/ocaml/ocaml",
+      "prCount": 2
     },
     {
       "name": "django",
@@ -189,12 +195,6 @@
       "displayName": "KrishiSetu",
       "repositoryUrl": "https://github.com/aditiraj2006/KrishiSetu",
       "prCount": 2
-    },
-    {
-      "name": "ocaml",
-      "displayName": "ocaml",
-      "repositoryUrl": "https://github.com/ocaml/ocaml",
-      "prCount": 1
     },
     {
       "name": "AlgoMate",

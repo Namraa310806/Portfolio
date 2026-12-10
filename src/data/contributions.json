@@ -28,6 +28,34 @@
     "mergedAt": "2026-12-08T18:42:23Z"
   },
   {
+    "id": "pr-openfoodfacts-explorer-2340",
+    "number": 2340,
+    "title": "fix(barcodes): preserve leading zeros in GS1 prefix matching",
+    "repository": "openfoodfacts-explorer",
+    "repositoryOwner": "openfoodfacts/openfoodfacts-explorer",
+    "repositoryUrl": "https://github.com/openfoodfacts/openfoodfacts-explorer",
+    "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2340",
+    "status": "Merged",
+    "category": "Backend",
+    "tier": "flagship",
+    "org": "off",
+    "mergedAt": "2026-12-09T20:52:48Z"
+  },
+  {
+    "id": "pr-ocaml-15469",
+    "number": 15469,
+    "title": "Fix unbuffered output_bigarray",
+    "repository": "ocaml",
+    "repositoryOwner": "ocaml/ocaml",
+    "repositoryUrl": "https://github.com/ocaml/ocaml",
+    "url": "https://github.com/ocaml/ocaml/pull/15469",
+    "status": "Merged",
+    "category": "Backend",
+    "tier": "community",
+    "org": null,
+    "mergedAt": "2026-12-09T20:46:00Z"
+  },
+  {
     "id": "pr-django-22244",
     "number": 22244,
     "title": "Fixed #37442 -- Fixed JSONL deserialization of Unicode line separators.",
