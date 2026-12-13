@@ -1,5 +1,19 @@
 [
   {
+    "id": "pr-celery-11247",
+    "number": 11247,
+    "title": "fix: use explicit UTF-8 encoding for text files",
+    "repository": "celery",
+    "repositoryOwner": "celery/celery",
+    "repositoryUrl": "https://github.com/celery/celery",
+    "url": "https://github.com/celery/celery/pull/11247",
+    "status": "Merged",
+    "category": "Backend",
+    "tier": "flagship",
+    "org": "celery",
+    "mergedAt": "2026-12-13T11:02:35Z"
+  },
+  {
     "id": "pr-ocaml-15484",
     "number": 15484,
     "title": "Fix Float.Array.shuffle rand validation",
@@ -54,6 +68,20 @@
     "tier": "community",
     "org": null,
     "mergedAt": "2026-12-09T20:46:00Z"
+  },
+  {
+    "id": "pr-celery-11207",
+    "number": 11207,
+    "title": "Fixed CouchDB backend handling of URL-encoded credentials.",
+    "repository": "celery",
+    "repositoryOwner": "celery/celery",
+    "repositoryUrl": "https://github.com/celery/celery",
+    "url": "https://github.com/celery/celery/pull/11207",
+    "status": "Merged",
+    "category": "Backend",
+    "tier": "flagship",
+    "org": "celery",
+    "mergedAt": "2026-12-13T07:49:40Z"
   },
   {
     "id": "pr-django-22244",
