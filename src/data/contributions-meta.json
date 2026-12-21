@@ -1,12 +1,12 @@
 {
-  "totalPRs": 223,
-  "totalRepositories": 16,
+  "totalPRs": 229,
+  "totalRepositories": 17,
   "flagshipRepos": [
     {
       "name": "celery",
       "displayName": "Celery",
       "repositoryUrl": "https://github.com/celery/celery",
-      "prCount": 13,
+      "prCount": 16,
       "org": "celery"
     },
     {
@@ -20,7 +20,7 @@
       "name": "openfoodfacts-explorer",
       "displayName": "Open Food Facts",
       "repositoryUrl": "https://github.com/openfoodfacts/openfoodfacts-explorer",
-      "prCount": 3,
+      "prCount": 4,
       "org": "off"
     },
     {
@@ -73,6 +73,12 @@
       "displayName": "SANJEEVANI",
       "repositoryUrl": "https://github.com/Ann-Maria-Jaison/SANJEEVANI",
       "prCount": 3
+    },
+    {
+      "name": "ocaml",
+      "displayName": "ocaml",
+      "repositoryUrl": "https://github.com/ocaml/ocaml",
+      "prCount": 2
     },
     {
       "name": "CertiNova",
@@ -140,7 +146,7 @@
       "name": "celery",
       "displayName": "Celery",
       "repositoryUrl": "https://github.com/celery/celery",
-      "prCount": 13
+      "prCount": 16
     },
     {
       "name": "agent-framework",
@@ -149,22 +155,28 @@
       "prCount": 5
     },
     {
+      "name": "openfoodfacts-explorer",
+      "displayName": "Open Food Facts",
+      "repositoryUrl": "https://github.com/openfoodfacts/openfoodfacts-explorer",
+      "prCount": 4
+    },
+    {
       "name": "UltimateHealth",
       "displayName": "UltimateHealth",
       "repositoryUrl": "https://github.com/SB2318/UltimateHealth",
       "prCount": 4
     },
     {
-      "name": "openfoodfacts-explorer",
-      "displayName": "Open Food Facts",
-      "repositoryUrl": "https://github.com/openfoodfacts/openfoodfacts-explorer",
-      "prCount": 3
-    },
-    {
       "name": "SANJEEVANI",
       "displayName": "SANJEEVANI",
       "repositoryUrl": "https://github.com/Ann-Maria-Jaison/SANJEEVANI",
       "prCount": 3
+    },
+    {
+      "name": "ocaml",
+      "displayName": "ocaml",
+      "repositoryUrl": "https://github.com/ocaml/ocaml",
+      "prCount": 2
     },
     {
       "name": "django",

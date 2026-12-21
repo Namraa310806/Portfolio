@@ -1,5 +1,65 @@
 [
   {
+    "number": 11247,
+    "title": "fix: use explicit UTF-8 encoding for text files",
+    "url": "https://github.com/celery/celery/pull/11247",
+    "mergedAt": "2026-12-13T11:02:35Z",
+    "repository": {
+      "name": "celery",
+      "nameWithOwner": "celery/celery"
+    }
+  },
+  {
+    "number": 15484,
+    "title": "Fix Float.Array.shuffle rand validation",
+    "url": "https://github.com/ocaml/ocaml/pull/15484",
+    "mergedAt": "2026-12-09T18:29:18Z",
+    "repository": {
+      "name": "ocaml",
+      "nameWithOwner": "ocaml/ocaml"
+    }
+  },
+  {
+    "number": 11220,
+    "title": "docs: note that prefork workers close Django's connection pool after …",
+    "url": "https://github.com/celery/celery/pull/11220",
+    "mergedAt": "2026-12-08T18:42:23Z",
+    "repository": {
+      "name": "celery",
+      "nameWithOwner": "celery/celery"
+    }
+  },
+  {
+    "number": 2340,
+    "title": "fix(barcodes): preserve leading zeros in GS1 prefix matching",
+    "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2340",
+    "mergedAt": "2026-12-09T20:52:48Z",
+    "repository": {
+      "name": "openfoodfacts-explorer",
+      "nameWithOwner": "openfoodfacts/openfoodfacts-explorer"
+    }
+  },
+  {
+    "number": 15469,
+    "title": "Fix unbuffered output_bigarray",
+    "url": "https://github.com/ocaml/ocaml/pull/15469",
+    "mergedAt": "2026-12-09T20:46:00Z",
+    "repository": {
+      "name": "ocaml",
+      "nameWithOwner": "ocaml/ocaml"
+    }
+  },
+  {
+    "number": 11207,
+    "title": "Fixed CouchDB backend handling of URL-encoded credentials.",
+    "url": "https://github.com/celery/celery/pull/11207",
+    "mergedAt": "2026-12-13T07:49:40Z",
+    "repository": {
+      "name": "celery",
+      "nameWithOwner": "celery/celery"
+    }
+  },
+  {
     "number": 22244,
     "title": "Fixed #37442 -- Fixed JSONL deserialization of Unicode line separators.",
     "url": "https://github.com/django/django/pull/22244",
