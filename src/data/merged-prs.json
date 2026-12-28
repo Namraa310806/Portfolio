@@ -1,5 +1,15 @@
 [
   {
+    "number": 15535,
+    "title": "Fixed Bytes.set_utf_8_uchar bounds checking.",
+    "url": "https://github.com/ocaml/ocaml/pull/15535",
+    "mergedAt": "2026-12-28T07:09:48Z",
+    "repository": {
+      "name": "ocaml",
+      "nameWithOwner": "ocaml/ocaml"
+    }
+  },
+  {
     "number": 11247,
     "title": "fix: use explicit UTF-8 encoding for text files",
     "url": "https://github.com/celery/celery/pull/11247",
@@ -2157,6 +2167,16 @@
     "repository": {
       "name": "LegalEase",
       "nameWithOwner": "AnuranjanJain/LegalEase"
+    }
+  },
+  {
+    "number": 21,
+    "title": "fix: secure password change authorization",
+    "url": "https://github.com/thedevanshagrawal/rezumix/pull/21",
+    "mergedAt": "2026-05-20T05:49:40Z",
+    "repository": {
+      "name": "rezumix",
+      "nameWithOwner": "thedevanshagrawal/rezumix"
     }
   },
   {
